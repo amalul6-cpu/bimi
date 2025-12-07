@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.2//EN"
+  "http://www.w3.org/Graphics/SVG/1.2/DTD/svg12.dtd">
+<svg version="1.2" baseProfile="tiny" xmlns="http://www.w3.org/2000/svg"
+     width="256" height="256" viewBox="0 0 256 256">
+  <!-- Background transparent (no rect) to let clients render on their own surfaces -->
+  <!-- Circle mark -->
+  <circle cx="128" cy="128" r="96" fill="#7A4DFF"/>
+  <!-- "X" mark constructed with paths (no text), centered -->
+  <path d="M92 84 L116 108 L92 132 L108 148 L132 124 L156 148 L172 132 L148 108 L172 84 L156 68 L132 92 L108 68 Z"
+        fill="#FFFFFF"/>
+</svg>
